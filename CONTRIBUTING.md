@@ -14,8 +14,7 @@ pip install -r requirements.txt
 pip install .
 ```
 
-`setup.py` requires Python 3.7 or later. GPU acceleration needs a CUDA-capable NVIDIA GPU
-(see the README's system requirements). `docs/developer_guide.md` describes the project
+`setup.py` requires Python 3.8 or later. There is no GPU code yet (see the README's system requirements). `docs/developer_guide.md` describes the project
 structure and coding guidelines in more detail.
 
 ## Verifying a change
