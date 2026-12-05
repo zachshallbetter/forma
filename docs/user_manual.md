@@ -19,7 +19,7 @@
 
 ## Introduction
 
-Forma is an advanced photogrammetry tool designed to create accurate 3D models from images of limbs or specific body parts. It is optimized for medical applications, including prosthetic design and anatomical studies.
+Forma is an early scaffold for a photogrammetry pipeline that is meant to build 3D models from images of limbs or other body parts, for prosthetic and orthotic design. It does not produce a 3D model yet and has not been validated for any clinical use. See the [README](../README.md) for what runs today.
 
 ## System Requirements
 
@@ -39,13 +39,15 @@ Forma is an advanced photogrammetry tool designed to create accurate 3D models f
 
 ## Detailed Commands
 
+**Planned interface.** The commands below describe the intended `forma` command line. They do not work today: the console script is not packaged and `src/main.py` rejects subcommands (see the README). Reconstruction and export are not implemented.
+
 ### 1. Preprocess Images
 
 ```bash
 forma preprocess --input_dir [RAW_IMAGES_DIR] --output_dir [PREPROCESSED_IMAGES_DIR]
 ```
 
-- **Description:** Enhances raw images by applying noise reduction and segmentation.
+- **Description:** Applies noise reduction, thresholding and edge detection to raw images.
 - **Options:**
   - `--input_dir`: Directory containing raw images.
   - `--output_dir`: Directory to save preprocessed images.
@@ -62,7 +64,7 @@ forma preprocess --input_dir data/raw_images --output_dir data/preprocessed_imag
 forma calibrate --images_dir [CALIBRATION_IMAGES_DIR] --output [CALIBRATION_DATA_FILE]
 ```
 
-- **Description:** Calibrates the camera to ensure accurate measurements.
+- **Description:** Calibrates the camera from chessboard images.
 - **Options:**
   - `--images_dir`: Directory containing calibration images.
   - `--output`: File to save calibration data.
@@ -180,4 +182,4 @@ Exiting interactive mode.
 
 ## Support
 
-For additional help, please visit our [GitHub repository](https://github.com/yourusername/forma) or contact support at support@example.com.
+For additional help, open an issue on the [GitHub repository](https://github.com/zachshallbetter/forma/issues). See also [SUPPORT.md](../SUPPORT.md).

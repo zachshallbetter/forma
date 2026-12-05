@@ -27,9 +27,7 @@ forma/
 ├── .gitignore
 ├── docs/
 │   ├── user_manual.md
-│   ├── developer_guide.md
-│   ├── api_reference.md
-│   └── changelog.md
+│   └── developer_guide.md
 ├── data/
 │   ├── images/
 │   ├── calibration/
@@ -65,7 +63,7 @@ forma/
 1. **Clone the Repository**
 
     ```bash
-    git clone https://github.com/yourusername/forma.git
+    git clone https://github.com/zachshallbetter/forma.git
     cd forma
     ```
 
@@ -82,7 +80,7 @@ forma/
     pip install -r requirements.txt
     ```
 
-4. **Install in Editable Mode**
+4. **Install in Editable Mode** (installs the package, but the `forma` console script does not work yet; see the README)
 
     ```bash
     pip install -e .
@@ -90,7 +88,7 @@ forma/
 
 ## Coding Guidelines
 
-- **Python Version:** Use Python 3.7 or higher.
+- **Python Version:** Use Python 3.8 or higher.
 - **Style Guide:** Follow [PEP 8](https://www.python.org/dev/peps/pep-0008/) coding standards.
 - **Type Hinting:** Use type annotations where appropriate.
 - **Logging:** Use the `logging` module for debug and error messages.

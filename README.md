@@ -38,7 +38,7 @@ Not implemented: accuracy guarantees, texture mapping, measurement tools on the 
 
 ## System Requirements
 
-- **Python**: Version 3.7 or higher
+- **Python**: Version 3.8 or higher (`open3d>=0.18` requires it)
 - **Dependencies**: OpenCV, NumPy, PyYAML, Open3D, Pillow, Matplotlib and scikit-learn (see `requirements.txt`)
 
 No GPU code exists yet. Hardware requirements have not been measured.
