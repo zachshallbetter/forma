@@ -1,5 +1,7 @@
 # Forma: Photogrammetric Reconstruction for Medical Applications (Early Scaffold)
 
+**Explore a photogrammetry pipeline for reconstructing anatomy from photos.** Forma is an early Python scaffold for research into generating 3D models from photographs.
+
 ## Overview
 
 **Forma** (Photogrammetric Reconstruction and Analysis for Medical Applications) is an early Python scaffold for a photogrammetry pipeline. The goal is to convert photos of anatomical structures into 3D models that could be used for:
